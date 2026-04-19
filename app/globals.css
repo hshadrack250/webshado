@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-base text-slate-100 min-h-screen;
+}
+
+.card {
+  @apply rounded-2xl border border-cyan-800/40 bg-slate-900/60 p-6 shadow-glow backdrop-blur;
+}
+
+.btn-primary {
+  @apply inline-flex items-center rounded-xl bg-cyan-500 px-5 py-2.5 font-semibold text-slate-900 transition hover:bg-cyan-400;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center rounded-xl border border-cyan-400/40 px-5 py-2.5 font-semibold text-cyan-200 transition hover:bg-cyan-400/10;
+}
